@@ -1,0 +1,16 @@
+body{
+    background-color:rgb(207, 205, 201)
+}
+
+.text{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-weight:200;
+}
+
+.RegisterContainer{
+    
+    display: block;
+    text-align: center;
+}
+
